@@ -1,0 +1,15 @@
+system:
+  default_workers: 4
+  chunk_size: 5000
+  sla_time_seconds: 300
+  max_ram_mb: 2048
+
+models:
+  weights:
+    threshold_model: 0.30
+    physics_model: 0.30
+    xgboost_model: 0.25
+    lstm_model: 0.15
+  thresholds:
+    critical: 0.40
+    warning: 0.70
